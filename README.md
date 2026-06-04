@@ -22,8 +22,7 @@ BP_image_digitize/
 ├── Codes/
 │   ├── Image_Transcription/
 │   │   ├── YOLOv8s benchmark transcription pipeline
-│   │   ├── Gemini-based transcription pipeline
-│   │   └── Evaluation utilities
+│   │   └── Gemini-based transcription pipeline
 │   │
 │   └── Synthetic_Image_Transcription/
 │       ├── Synthetic BP image generation
