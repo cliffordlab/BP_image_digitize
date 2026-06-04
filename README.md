@@ -13,7 +13,26 @@ The repository contains:
 
 ## Repository Structure
 
-text BP_image_digitize/ │ ├── YOLOv8s_Saved_model/ │   └── Fine-tuned benchmark model weights │ ├── Codes/ │   ├── Image_Transcription/ │   │   ├── YOLOv8s benchmark transcription pipeline │   │   ├── Gemini-based transcription pipeline │   │   └── Evaluation utilities │   │ │   └── Synthetic_Image_Transcription/ │       ├── Synthetic BP image generation │       ├── Automatic YOLO label generation │       └── Helper functions and utilities │ ├── LICENSE └── README.md 
+```text
+BP_image_digitize/
+│
+├── YOLOv8s_Saved_model/
+│   └── Fine-tuned benchmark YOLOv8s model weights
+│
+├── Codes/
+│   ├── Image_Transcription/
+│   │   ├── YOLOv8s benchmark transcription pipeline
+│   │   ├── Gemini-based transcription pipeline
+│   │   └── Evaluation utilities
+│   │
+│   └── Synthetic_Image_Transcription/
+│       ├── Synthetic BP image generation
+│       ├── Automatic YOLO annotation generation
+│       └── Helper functions and utilities
+│
+├── LICENSE
+└── README.md
+```
 
 ## Citation
 
