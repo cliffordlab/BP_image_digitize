@@ -1,5 +1,7 @@
 # BP Image Digitize
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20654470.svg)](https://doi.org/10.5281/zenodo.20654470)
+
 This repository accompanies the paper:
 
 "An Open Large-Scale, Real-World Dataset of Blood Pressure Device Images and a Benchmark Algorithm for Edge Transcription"
@@ -38,6 +40,8 @@ BP_image_digitize/
 If you use this repository, dataset, model weights, or code in your research, please cite:
 
 Nikookar et al., An Open Large-Scale, Real-World Dataset of Blood Pressure Device Images and a Benchmark Algorithm for Edge Transcription, 2026.
+
+Software DOI: https://doi.org/10.5281/zenodo.20654470
 
 ## License
 
