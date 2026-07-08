@@ -18,18 +18,27 @@ The repository contains:
 ```text
 BP_image_digitize/
 │
-├── YOLOv8s_Saved_model/
-│   └── Fine-tuned benchmark YOLOv8s model weights
+├── Paper/
+│   └── Submitted manuscript (PDF)
+│
+├── YOLOv8s_Saved_Model/
+│   ├── Benchmark model weights
+│   └── Synthetic + real fine-tuned model weights
 │
 ├── Codes/
 │   ├── Image_Transcription/
 │   │   ├── YOLOv8s benchmark transcription pipeline
-│   │   └── Gemini-based transcription pipeline
+│   │   ├── Gemini-based transcription pipeline
+│   │   └── Training pipeline
 │   │
-│   └── Synthetic_Image_Transcription/
+│   └── Synthetic_Image_Generation/
 │       ├── Synthetic BP image generation
 │       ├── Automatic YOLO annotation generation
 │       └── Helper functions and utilities
+│
+├── App/
+│   ├── Source_Code/
+│   └── BP_Image_Transcription.apk
 │
 ├── LICENSE
 └── README.md
@@ -37,11 +46,16 @@ BP_image_digitize/
 
 ## Citation
 
-If you use this repository, dataset, model weights, or code in your research, please cite:
 
-Nikookar et al., An Open Large-Scale, Real-World Dataset of Blood Pressure Device Images and a Benchmark Algorithm for Edge Transcription, 2026.
+If you use this dataset, software, model weights, or code in your research, please cite the accompanying manuscript:
 
-Software DOI: https://doi.org/10.5281/zenodo.20654470
+Nikookar et al.
+
+*An Open Large-Scale, Real-World Dataset of Blood Pressure Device Images and a Benchmark Algorithm for Edge Transcription.*
+
+Submitted to *Machine Learning: Health*, 2026.
+
+A PDF of the submitted manuscript is included in this repository and will be updated with the final published version once available.
 
 ## License
 
