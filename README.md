@@ -21,9 +21,9 @@ BP_image_digitize/
 ├── Paper/
 │   └── Submitted manuscript (PDF)
 │
-├── YOLOv8s_Saved_Model/
+├── Saved_Models/
 │   ├── Benchmark model weights
-│   └── Synthetic + real fine-tuned model weights
+│   └── Synthetic_plus_real model weights
 │
 ├── Codes/
 │   ├── Image_Transcription/
