@@ -37,7 +37,7 @@ BP_image_digitize/
 │       └── Helper functions and utilities
 │
 ├── App/
-│   ├── Source_Code/
+│   ├── Source_Code
 │   └── BP_Image_Transcription.apk
 │
 ├── LICENSE
@@ -46,16 +46,11 @@ BP_image_digitize/
 
 ## Citation
 
-
 If you use this dataset, software, model weights, or code in your research, please cite the accompanying manuscript:
 
-Nikookar et al.
+Nikookar et al. **An Open Large-Scale, Real-World Dataset of Blood Pressure Device Images and a Benchmark Algorithm for Edge Transcription.** Submitted to *Machine Learning: Health*, 2026.
 
-*An Open Large-Scale, Real-World Dataset of Blood Pressure Device Images and a Benchmark Algorithm for Edge Transcription.*
-
-Submitted to *Machine Learning: Health*, 2026.
-
-A PDF of the submitted manuscript is included in this repository and will be updated with the final published version once available.
+A PDF of the submitted manuscript is included in the `Paper/` directory and will be updated with the final published version once available.
 
 ## License
 
