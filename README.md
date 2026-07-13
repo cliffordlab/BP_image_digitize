@@ -6,12 +6,16 @@ This repository accompanies the paper:
 
 "An Open Large-Scale, Real-World Dataset of Blood Pressure Device Images and a Benchmark Algorithm for Edge Transcription"
 
+SMART-BP (Seven-segment Medical Automated Recognition and Transcription for Blood Pressure) is an edge-deployable framework for automated blood pressure image transcription. The repository also includes SMART-BP+, a model variant trained using both synthetic and real-world BP images.
+
 The repository contains:
 
-- A benchmark YOLOv8s-based blood pressure transcription model.
-- Code for blood pressure image transcription using both YOLOv8s and Gemini.
-- Synthetic blood pressure image generation tools with automatic YOLO-format annotation generation.
-- Fine-tuned YOLOv8s model weights used in the benchmark experiments.
+- SMART-BP: an edge-deployable blood pressure image transcription framework based on YOLOv8s.
+- SMART-BP+: a variant trained using a combination of synthetic and real-world BP images.
+- Code for blood pressure image transcription using SMART-BP and Gemini 3.0 Flash.
+- A synthetic blood pressure image generation framework with automatic YOLO-format annotation generation.
+- Fine-tuned model weights for both SMART-BP and SMART-BP+.
+  
 
 ## Repository Structure
 
@@ -22,14 +26,13 @@ BP_image_digitize/
 │   └── Submitted manuscript (PDF)
 │
 ├── Saved_Models/
-│   ├── Benchmark model weights
-│   └── Synthetic_plus_real model weights
+│   ├── SMART-BP weights
+│   └── SMART-BP+ weights
 │
 ├── Codes/
 │   ├── Image_Transcription/
-│   │   ├── YOLOv8s benchmark transcription pipeline
-│   │   ├── Gemini-based transcription pipeline
-│   │   └── Training pipeline
+│   │   ├── SMART-BP/SMART-BP+ transcription pipeline
+│   │   └── Gemini-based transcription pipeline
 │   │
 │   └── Synthetic_Image_Generation/
 │       ├── Synthetic BP image generation
