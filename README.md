@@ -1,6 +1,6 @@
 # BP Image Digitize
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20654470.svg)](https://doi.org/10.5281/zenodo.20654469)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20654469.svg)](https://doi.org/10.5281/zenodo.20654469)
 
 This repository accompanies the paper:
 
