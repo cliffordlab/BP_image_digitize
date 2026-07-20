@@ -1,0 +1,45 @@
+# Build outputs
+build/
+app/build/
+app/release/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Gradle
+.gradle/
+gradle/gradle-4.4/
+local.properties
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+
+# Signing (never commit credentials)
+keystore.properties
+*.jks
+*.keystore
+
+# Firebase / Fabric (not used in this project)
+app/google-services.json
+app/fabric.properties
+
+# Chaquopy build Python — set in app/build.gradle, not committed
+# buildPython path is machine-local
+
+# Profiling captures
+*.hprof
+profile_*/
+graphify-out/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env

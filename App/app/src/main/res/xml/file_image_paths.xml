@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Path to “Documents -->
+    <external-path
+        name="external_documents"
+        path="Documents/" />
+    <!-- Access to external files -->
+    <external-path name="external_files" path="." />
+    <!-- Access to external cache (for temporary image) -->
+    <cache-path name="cache_files" path="." />
+    <!-- Internal file access (if you use getFilesDir()) -->
+    <files-path name="internal_files" path="." />
+</paths>
