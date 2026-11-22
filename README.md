@@ -72,8 +72,8 @@ Commercial users should be aware that use of this repository may require license
 
 Ultralytics licensing information is available at: https://www.ultralytics.com/license
 
-For commercial licensing of this repository, dataset, model weights, or related intellectual property, please contact: gari@gatech.edu
+For commercial licensing of this repository, dataset, model weights, or related intellectual property, please contact: gdc@jhu.edu
 
 ## Contact
 
-Questions, bug reports, collaboration inquiries, and licensing requests should be directed to: gari@gatech.edu
+Questions, bug reports, collaboration inquiries, and licensing requests should be directed to: gdc@jhu.edu
